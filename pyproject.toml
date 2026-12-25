@@ -1,0 +1,19 @@
+[project]
+name = "echo360-dl"
+version = "0.1.0"
+description = "Download Echo360 lecture videos from the courses you have access to."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+]
+
+[project.scripts]
+echo360-dl = "echo360_dl.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/echo360_dl"]

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.DS_Store
+
+# local downloads / caches
+lectures/
+download/
+.cache/
+download.log
